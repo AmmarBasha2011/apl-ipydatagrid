@@ -1,20 +1,20 @@
 {
-  "name": "ipydatagrid",
-  "package": "ipydatagrid",
-  "version": "1.0.0",
-  "title": "مكتبة ipydatagrid — مكتبة ipydatagrid للغة APL للغة APL",
-  "description": "مكتبة ipydatagrid للغة APL. كلمات عربية للغة APL تلف حزمة ipydatagrid.",
-  "entry": "ipydatagrid_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ipydatagrid"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ipydatagrid"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ipydatagrid"
+ "name": "ipydatagrid",
+ "package": "ipydatagrid",
+ "version": "1.0.0",
+ "title": "مكتبة ipydatagrid للغة APL",
+ "description": "مكتبة ipydatagrid للغة APL. كلمات عربية للغة APL تلف حزمة ipydatagrid.",
+ "entry": "ipydatagrid_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ipydatagrid"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ipydatagrid"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ipydatagrid"
 }
