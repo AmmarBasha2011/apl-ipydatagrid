@@ -3,7 +3,7 @@
  "package": "ipydatagrid",
  "version": "1.0.0",
  "title": "مكتبة ipydatagrid للغة APL",
- "description": "مكتبة ipydatagrid للغة APL. كلمات عربية للغة APL تلف حزمة ipydatagrid.",
+ "description": "شبكات بيانات سريعة داخل Jupyter بأسماء عربية: تحويل البيانات وإلغاء التحديد.",
  "entry": "ipydatagrid_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
